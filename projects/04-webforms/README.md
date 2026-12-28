@@ -1,26 +1,27 @@
-# Project 04 — Web Form Regression Automation
+# Project 04 — Selenium Demo Web Form Automation
 
 ## Objective
-Build a reusable Selenium regression suite for common web-form controls and validation behavior.
+Practice reusable UI automation for common form controls using Selenium's public demo web form.
 
-## Planned test scenarios
-- Required and optional text fields.
-- Email and numeric input validation where applicable.
-- Dropdown, radio-button, and checkbox behavior.
-- Submit success and validation error states.
-- Boundary values when min/max limits are defined.
-- Keyboard navigation and browser refresh behavior.
+## Implemented automation
+- Open the demo web form and wait for the text field.
+- Enter a text value.
+- Select the visible option "Two".
+- Enable the checkbox.
+- Submit and assert the "Received!" confirmation.
+- Page Object Model class: `SeleniumWebFormPage`.
+- TestNG class: `SeleniumWebFormTest`.
+- Included in the root `testng.xml` suite.
 
 ## Technical approach
 - Java 21, Selenium WebDriver, TestNG, and Maven.
-- Reusable page objects and data providers.
-- Explicit waits and clear assertions.
-- Positive, negative, and boundary-value test groups.
+- Page Object Model and explicit waits.
+- Uses the Selenium project's public practice form.
 
-## Completion checklist
-- [ ] Select and document a stable demo form.
-- [ ] Implement reusable page objects and test classes.
-- [ ] Execute tests and attach the actual TestNG report.
-- [ ] Document browser and environment details.
+## Run
+```bash
+mvn -Dtest=SeleniumWebFormTest test
+```
 
-**Status:** Practice project scaffold. Test outcomes must be added after execution.
+## Status
+**Code scaffold committed; browser execution and TestNG results are not yet verified.**
