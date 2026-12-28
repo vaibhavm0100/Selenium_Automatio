@@ -1,14 +1,17 @@
 # Selenium Automation Testing Portfolio
 
-Java + Selenium automation practice repository.
+A Java-based UI automation portfolio using Selenium WebDriver, TestNG, and Maven.
 
 ## Projects
-1. SauceDemo UI Automation — login, inventory, cart, and checkout scenarios.
-2. OrangeHRM UI Automation — authentication and employee/admin workflow practice.
-3. ParaBank UI Automation — demo banking navigation and form validation.
-4. Web Form Regression Suite — reusable browser-based form validation checks.
 
-## Stack
+| Project | Focus | Status |
+|---|---|---|
+| [01 — SauceDemo](./projects/01-saucedemo/README.md) | Login, inventory, cart, checkout | Practice scaffold; execution pending |
+| [02 — OrangeHRM](./projects/02-orangehrm/README.md) | Authentication, dashboard, employee search/forms | Practice specification; execution pending |
+| [03 — ParaBank](./projects/03-parabank/README.md) | Demo banking navigation and form validation | Practice specification; execution pending |
+| [04 — Web Forms](./projects/04-webforms/README.md) | Reusable form validation regression suite | Practice scaffold; execution pending |
+
+## Technology stack
 - Java 21
 - Selenium WebDriver
 - TestNG
@@ -16,8 +19,15 @@ Java + Selenium automation practice repository.
 - Page Object Model (POM)
 - Git and GitHub
 
-## Important
-Project folders begin as structured practice specifications. Add executable tests, run them against the target demo site, and update results only after execution. Do not treat planned scenarios as passed tests.
+## Engineering practices
+- Keep locators and page actions in page objects.
+- Prefer explicit waits over fixed sleeps.
+- Use meaningful assertions and readable test names.
+- Keep credentials and sensitive data out of source control.
+- Attach actual test reports and failure evidence after execution.
+
+## Project status
+These folders document project scope and implementation plans. They are not represented as completed automation runs. Add runnable test classes and publish pass/fail results only after executing them against the selected demo application.
 
 ## Author
-Vaibhav Mane — [GitHub](https://github.com/vaibhavm0100)
+**Vaibhav Mane** — [@vaibhavm0100](https://github.com/vaibhavm0100)
