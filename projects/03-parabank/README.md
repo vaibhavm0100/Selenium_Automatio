@@ -1,28 +1,24 @@
 # Project 03 — ParaBank UI Automation
 
 ## Objective
-Automate selected UI workflows on a public banking demo using synthetic test data only.
+Automate a safe negative authentication scenario on the public ParaBank demo using synthetic test data only.
 
-## Planned test scenarios
-- Login validation with demo credentials.
-- Account overview and transaction navigation.
-- Transaction search and form validation.
-- Transfer form required-field and invalid-input checks.
-- Logout and navigation regression.
+## Implemented automation
+- Invalid username/password submission.
+- Assertion for the demo application's invalid-credentials message.
+- Page Object Model class: `ParaBankLoginPage`.
+- TestNG class: `ParaBankLoginTest`.
+- Included in the root `testng.xml` suite.
 
 ## Technical approach
 - Java 21, Selenium WebDriver, TestNG, and Maven.
-- Page Object Model with reusable form helpers.
-- Explicit waits and assertions on visible outcomes.
-- Keep test data separate from test logic.
+- Explicit wait for the visible login error.
+- Synthetic invalid values only; no real banking information is used.
 
-## Safety
-Use only the public demo environment and synthetic values. Never use real banking credentials, account numbers, or personal financial information.
+## Run
+```bash
+mvn -Dtest=ParaBankLoginTest test
+```
 
-## Completion checklist
-- [ ] Implement page objects and test classes.
-- [ ] Execute supported scenarios against the demo.
-- [ ] Add actual reports and screenshots for failures.
-- [ ] Record environment and known limitations.
-
-**Status:** Practice project specification. No execution result is claimed yet.
+## Status
+**Code scaffold committed; browser execution and TestNG results are not yet verified.**
