@@ -4,12 +4,12 @@ A Java-based UI automation portfolio using Selenium WebDriver, TestNG, and Maven
 
 ## Projects
 
-| Project | Focus | Status |
+| Project | Focus | Implementation status |
 |---|---|---|
-| [01 — SauceDemo](./projects/01-saucedemo/README.md) | Login, inventory, cart, checkout | Practice scaffold; execution pending |
-| [02 — OrangeHRM](./projects/02-orangehrm/README.md) | Authentication, dashboard, employee search/forms | Practice specification; execution pending |
-| [03 — ParaBank](./projects/03-parabank/README.md) | Demo banking navigation and form validation | Practice specification; execution pending |
-| [04 — Web Forms](./projects/04-webforms/README.md) | Reusable form validation regression suite | Practice scaffold; execution pending |
+| [01 — SauceDemo](./projects/01-saucedemo/README.md) | Login, inventory, cart | TestNG test class added; execution pending |
+| [02 — OrangeHRM](./projects/02-orangehrm/README.md) | Valid and invalid login | Page object and TestNG tests added; execution pending |
+| [03 — ParaBank](./projects/03-parabank/README.md) | Invalid login validation | Page object and TestNG test added; execution pending |
+| [04 — Web Forms](./projects/04-webforms/README.md) | Text, dropdown, checkbox, submit | Page object and TestNG test added; execution pending |
 
 ## Technology stack
 - Java 21
@@ -23,15 +23,29 @@ A Java-based UI automation portfolio using Selenium WebDriver, TestNG, and Maven
 - [Local execution guide](./docs/EXECUTION_GUIDE.md)
 - [Automation test case matrix](./docs/TEST_CASE_MATRIX.md)
 
+## Run the full suite
+
+```bash
+mvn test
+```
+
+Run an individual test class:
+
+```bash
+mvn -Dtest=OrangeHrmLoginTest test
+mvn -Dtest=ParaBankLoginTest test
+mvn -Dtest=SeleniumWebFormTest test
+```
+
 ## Engineering practices
 - Keep locators and page actions in page objects.
 - Prefer explicit waits over fixed sleeps.
 - Use meaningful assertions and readable test names.
 - Keep credentials and sensitive data out of source control.
-- Attach actual test reports and failure evidence after execution.
+- Publish pass/fail reports only after executing tests.
 
 ## Project status
-These folders document project scope and implementation plans. They are not represented as completed automation runs. Add runnable test classes and publish pass/fail results only after executing them against the selected demo application.
+Automation code scaffolds and TestNG suite entries have been committed for all four practice projects. Browser execution has not yet been performed or verified. Public demo applications may change their availability, credentials, or page markup.
 
 ## Author
 **Vaibhav Mane** — [@vaibhavm0100](https://github.com/vaibhavm0100)
