@@ -5,4 +5,9 @@
       <class name="com.vaibhavm.tests.SauceDemoLoginTest"/>
     </classes>
   </test>
+  <test name="OrangeHRM Login Tests">
+    <classes>
+      <class name="com.vaibhavm.tests.OrangeHrmLoginTest"/>
+    </classes>
+  </test>
 </suite>
