@@ -10,4 +10,9 @@
       <class name="com.vaibhavm.tests.OrangeHrmLoginTest"/>
     </classes>
   </test>
+  <test name="ParaBank Login Tests">
+    <classes>
+      <class name="com.vaibhavm.tests.ParaBankLoginTest"/>
+    </classes>
+  </test>
 </suite>
