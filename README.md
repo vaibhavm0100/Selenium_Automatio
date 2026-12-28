@@ -19,6 +19,10 @@ A Java-based UI automation portfolio using Selenium WebDriver, TestNG, and Maven
 - Page Object Model (POM)
 - Git and GitHub
 
+## Documentation
+- [Local execution guide](./docs/EXECUTION_GUIDE.md)
+- [Automation test case matrix](./docs/TEST_CASE_MATRIX.md)
+
 ## Engineering practices
 - Keep locators and page actions in page objects.
 - Prefer explicit waits over fixed sleeps.
