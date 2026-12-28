@@ -15,7 +15,7 @@ public class SauceDemoLoginTest extends BaseTest {
         driver.findElement(By.id("login-button")).click();
 
         Assert.assertTrue(
-            driver.findElement(By className("inventory_list")).isDisplayed(),
+            driver.findElement(By.className("inventory_list")).isDisplayed(),
             "Inventory page should be visible after successful login"
         );
     }
