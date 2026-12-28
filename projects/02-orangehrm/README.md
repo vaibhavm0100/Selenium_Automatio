@@ -1,26 +1,28 @@
 # Project 02 — OrangeHRM UI Automation
 
 ## Objective
-Practice maintainable browser automation for authentication and selected HR portal workflows in a public demo environment.
+Practice maintainable browser automation for authentication in the public OrangeHRM demo environment.
 
-## Planned test scenarios
-- Valid and invalid login.
-- Dashboard visibility and navigation.
-- Search and filter accessible employee lists.
-- Required-field and invalid-input validation on demo forms.
-- Logout and session behavior.
-- Role-dependent navigation only when supported by the available demo account.
+## Implemented automation
+- Valid demo admin login and dashboard visibility assertion.
+- Invalid-password login and error-message assertion.
+- Page Object Model class: `OrangeHrmLoginPage`.
+- TestNG class: `OrangeHrmLoginTest`.
+- Included in the root `testng.xml` suite.
 
 ## Technical approach
 - Java 21, Selenium WebDriver, TestNG, and Maven.
-- Page Object Model and reusable page components.
-- Explicit waits, stable locators, and meaningful assertions.
-- Data-driven positive and negative tests.
+- Explicit waits and reusable page object methods.
+- Locators target the current public demo login page.
 
-## Completion checklist
-- [ ] Implement page objects and test classes.
-- [ ] Execute tests against the current demo build.
-- [ ] Attach TestNG report and reproducible failure evidence.
-- [ ] Record browser and environment details.
+## Run
+From the repository root:
 
-**Status:** Practice project specification. Execution results are not yet recorded.
+```bash
+mvn -Dtest=OrangeHrmLoginTest test
+```
+
+The public demo may change its credentials, markup, or availability. Confirm the current demo credentials before treating a failure as an application defect.
+
+## Status
+**Code scaffold committed; browser execution and TestNG results are not yet verified.**
